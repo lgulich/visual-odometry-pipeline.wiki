@@ -1,7 +1,7 @@
 ### General list of lists
 List of lists are saved as a Matlab matrix, where every column is a sublist.
 
-Example:
+Example:  
 a list of 3d points would be:
 <pre>
 point_list = [x_1, x_2, x_3, x_4, ...;  
