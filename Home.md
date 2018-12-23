@@ -1,6 +1,6 @@
 Welcome to the vision_project wiki!
 
 Find information on:
-* [[file outline]]
-* [[parameter conventions]]
-* [[used external functions]]
+* [[File Structure]]
+* [[Parameter Conventions]]
+* [[Used external Functions]]
