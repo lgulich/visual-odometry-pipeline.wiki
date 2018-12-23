@@ -7,3 +7,5 @@ Example:
 ```
 
 * `detectHarrisFeatures`, getKeypoints.m, detects features with the Harris method
+* `detectSURFFeatures`, getKeypoints.m, detects features with the SURF method
+* `detectFASTFeatures`, getKeypoints.m, detects features with the FAST method
