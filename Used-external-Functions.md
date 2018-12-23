@@ -10,3 +10,7 @@ Example:
 * `detectSURFFeatures`, getKeypoints.m, detects features with the SURF method
 * `detectFASTFeatures`, getKeypoints.m, detects features with the FAST method
 * `cornerPoints.selectStrongest`, getKeypoints.m, select the strongest keypoints
+* `extractFeatures`, getDescriptors.m, extract the descriptors from an image and its keypoints
+* `matchFeatures`, getMatchedKeypoints.m, match the keypoints between 2 images
+* `estimateFundamentalMatrix`, getRelativePose.m, estimate the fundamental matrix using RANSAC and the 8 point algorithm
+*
