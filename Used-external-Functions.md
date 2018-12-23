@@ -13,4 +13,7 @@ Example:
 * `extractFeatures`, getDescriptors.m, extract the descriptors from an image and its keypoints
 * `matchFeatures`, getMatchedKeypoints.m, match the keypoints between 2 images
 * `estimateFundamentalMatrix`, getRelativePose.m, estimate the fundamental matrix using RANSAC and the 8 point algorithm
-*
+* `relativeCameraPose`, getRelativePose.m, get the camera movement between the frames
+* `cameraPoseToExtrinsics`, getLandmarks.m, get the extrinsic matrix of the camear used to map camera coordinates to world coordinates
+* `cameraMatrix`, getLandmarks.m, get the projection matrix M of the camera by M = [R|t]*K
+* `triangulate`, getLandmarks.m, triangulate the 2d keypoints to a 3d pointcloud
