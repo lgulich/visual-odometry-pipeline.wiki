@@ -6,4 +6,4 @@ Example:
 * myFun, my_file.m, does nothing
 ```
 
-* (first entry here)
+* detectHarrisFeatures, getKeypoints.m, detects features with the Harris method
