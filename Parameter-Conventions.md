@@ -18,4 +18,4 @@ K = params.cam.IntrinsicMatrix'
 ```
 By using this cameraParameters class, the camera parameters can easily be passed to internal matlab functions.
 
-**However there is one point to be careful about:** make sure to transpose the matrix (as demonstrated in the command above), as matlab saves the K matrix in the transposed form.
+**However there is one point to be careful about:** make sure to transpose the matrix (as demonstrated in the command above), as Matlab saves the K matrix in the transposed form.
