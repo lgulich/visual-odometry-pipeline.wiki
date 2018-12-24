@@ -1,5 +1,5 @@
 The project is organized in the following folders:
-* `/`: root of the project, contains the main executable, aswell as the project-pdf
+* `/`: root of the project, contains the main executable, as well as the project-pdf
 * `/data`: contains all the datasets
     * `/data/kitti`: the KITTI dataset
     * `/data/malaga`: the MALAGA dataset
