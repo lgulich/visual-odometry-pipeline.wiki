@@ -17,3 +17,6 @@ Example:
 * `cameraPoseToExtrinsics`, getLandmarks.m, get the extrinsic matrix of the camear used to map camera coordinates to world coordinates
 * `cameraMatrix`, getLandmarks.m, get the projection matrix M of the camera by M = [R|t]*K
 * `triangulate`, getLandmarks.m, triangulate the 2d keypoints to a 3d pointcloud
+
+### Non Matlap libraries
+* for image rectification of ascento dataset: [undistorter](https://github.com/schneith/undistorter)
